@@ -1,0 +1,16 @@
+# Raw Olist dataset (~126 MB) - download it from Kaggle, never commit it
+olist_*.csv
+product_category_name_translation.csv
+*.zip
+
+# NOTE: dashboard_data.csv and state_points.csv ARE committed on purpose.
+# They are small, cleaned outputs of the notebook that the Streamlit dashboard needs.
+
+# Python / Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+~$*.pptx
