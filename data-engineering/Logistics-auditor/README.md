@@ -13,7 +13,7 @@ Across 96,470 delivered orders, **6.8% arrived after the promised date**. The CE
 | Deliverable | Link |
 |---|---|
 | 📓 **Notebook** (Google Colab) | [Open in Colab](https://colab.research.google.com/github/Super-Talen/AmaliTech-DEG-Project-based-challenges/blob/main/data-engineering/Logistics-auditor/delivery_audit.ipynb) · in this folder: [`delivery_audit.ipynb`](delivery_audit.ipynb) and the HTML export [`delivery_audit.html`](delivery_audit.html) |
-| 📊 **Dashboard** (Streamlit Cloud, public) | **[ADD STREAMLIT LINK HERE]** · source: [`app.py`](app.py) |
+| 📊 **Dashboard** (Streamlit Cloud, public) | [Open the live dashboard](https://amalitech-deg-project-based-challenges-qladzre9ke2jl7er2e3bfu.streamlit.app/) · source: [`app.py`](app.py) |
 | 🎞️ **Presentation** (slides) | [Delivery_Audit_Presentation.pdf](https://github.com/Super-Talen/AmaliTech-DEG-Project-based-challenges/blob/main/data-engineering/Logistics-auditor/presentation/Delivery_Audit_Presentation.pdf) · editable version: [`.pptx`](presentation/Delivery_Audit_Presentation.pptx) |
 
 ## C. Technical Explanation
