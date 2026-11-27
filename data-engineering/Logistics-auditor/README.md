@@ -78,7 +78,7 @@ Product categories are shown in English via `product_category_name_translation.c
 
 ## How to reproduce
 
-1. Download the [Olist dataset from Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) and put the CSV files **in the same folder as the notebook** (they are git-ignored and not committed).
+1. Put the [Olist dataset CSVs from Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) **in the same folder as the notebook** (they are git-ignored and not committed). **In Google Colab, or anywhere the CSVs are missing, just click "Run all"**: the notebook downloads the dataset from Kaggle's public link automatically (no Kaggle account needed).
 2. `pip install -r requirements.txt`
 3. Run `delivery_audit.ipynb` top to bottom. It uses relative paths only, saves every chart to `charts/`, and writes the small `dashboard_data.csv` + `state_points.csv` files used by the dashboard.
 4. Dashboard: `streamlit run app.py`
