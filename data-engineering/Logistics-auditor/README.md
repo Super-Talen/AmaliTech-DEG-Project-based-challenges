@@ -6,7 +6,7 @@
 
 ## A. Executive Summary
 
-Across 96,470 delivered orders, **6.8% arrived after the promised date**. The CEO's hunch is half right: estimates are inaccurate (only 8% land within ±3 days), but nationally they are too *cautious*, and the median parcel arrives 12 days early. The broken promises are **regional**. **All nine Northeast states** are above average (Alagoas 21%, Maranhão 17%), and **Rio de Janeiro** alone holds 23% of all late orders, so the **Northeast + Rio make up 22% of orders but 40% of late orders**. On top of that, two **nationwide** peak-season breakdowns (Black Friday 2017 and Feb–Mar 2018) made every region 3–4x worse at once. Lateness is what drives bad reviews (4.29★ on time vs **1.74★** when 5+ days late), and in **72% of late orders the seller shipped on time and the carrier caused the delay**. The fix is route-based delivery estimates and better carriers on the Northeast and Rio routes.
+Across 96,470 delivered orders, **6.8% arrived after the promised date**. The CEO's hunch is half right: estimates are inaccurate (only 8% land within ±3 days), but nationally they are too *cautious*, and the median parcel arrives 12 days early. The broken promises are **regional**. **All nine Northeast states** are above average (Alagoas 21%, Maranhão 17%), and **Rio de Janeiro** alone holds 23% of all late orders, so the **Northeast + Rio make up 22% of orders but 40% of late orders**. On top of that, two **nationwide** peak-season breakdowns (Black Friday 2017 and Feb–Mar 2018) made every region 2.7–4.4x worse at once. Lateness is what drives bad reviews (4.29★ on time vs **1.74★** when 5+ days late), and in **72% of late orders the seller shipped on time and the carrier caused the delay**. The fix is route-based delivery estimates and better carriers on the Northeast and Rio routes.
 
 ## B. Project Links
 
@@ -49,7 +49,7 @@ Each late order is then **blamed** on the seller if they handed the parcel over 
 Without this split, the natural reaction to bad reviews is to pressure sellers. The data shows that would target only ~28% of the problem. This analysis sends the budget to where most of the late days actually happen.
 
 ### Bonus: Translation challenge
-Product categories are shown in English via `product_category_name_translation.csv` (plus the two manual additions above). Result: **category is not the root cause**. All large categories sit between ~6% and 8% late. Office furniture takes much longer to arrive (20 days vs 12.5 for electronics), but its promises are padded too, so it is late only slightly more often (8.1% vs 7.7%).
+Product categories are shown in English via `product_category_name_translation.csv` (plus the two manual additions above). Result: **category is not the root cause**. The 15 largest categories all sit between 5.4% and 8.1% late, close to the national 6.8%. Office furniture takes much longer to arrive (20 days vs 12.5 for electronics), but its promises are padded too, so it is late only slightly more often (8.1% vs 7.7%).
 
 ---
 
